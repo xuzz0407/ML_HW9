@@ -1,0 +1,434 @@
+{
+  "paper": "注音符號",
+  "title": "注音符號",
+  "paperId": "builtin:manuscipt-002",
+  "promptOrder": "ˇˉˊˋ˙ㄅㄆㄇㄈㄉㄊㄋㄌㄍㄎㄏㄐㄑㄒㄓㄔㄕㄖㄗㄘㄙㄚㄛㄜㄝㄞㄟㄠㄡㄢㄣㄤㄥㄦㄧㄨㄩ",
+  "styleModelSha256": "4feae7eef762547d98d0e30b96e9565405554d8d77a0b7681fe7a71c6d30a033",
+  "references": {
+    "formAndStrokeCount": "https://language.moe.gov.tw/001/Upload/files/SITE_CONTENT/M0001/deploy/html_ch/index.html",
+    "strokeOrder": "https://stroke-order.learningweb.moe.edu.tw/phonetic.jsp?la=0"
+  },
+  "method": "original stroke centerlines based on Taiwanese forms, fitted neat/loose user style",
+  "entries": [
+    {
+      "index": 0,
+      "char": "ˇ",
+      "filename": "ˇ.svg",
+      "strokeCount": 1,
+      "source": "依教育部標準自主繪製筆畫構形",
+      "sourceUrl": "https://language.moe.gov.tw/001/Upload/files/SITE_CONTENT/M0001/deploy/html_ch/index.html",
+      "license": null,
+      "reusedOriginal": false
+    },
+    {
+      "index": 1,
+      "char": "ˉ",
+      "filename": "ˉ.svg",
+      "strokeCount": 1,
+      "source": "依教育部標準自主繪製筆畫構形",
+      "sourceUrl": "https://language.moe.gov.tw/001/Upload/files/SITE_CONTENT/M0001/deploy/html_ch/index.html",
+      "license": null,
+      "reusedOriginal": false
+    },
+    {
+      "index": 2,
+      "char": "ˊ",
+      "filename": "ˊ.svg",
+      "strokeCount": 1,
+      "source": "依教育部標準自主繪製筆畫構形",
+      "sourceUrl": "https://language.moe.gov.tw/001/Upload/files/SITE_CONTENT/M0001/deploy/html_ch/index.html",
+      "license": null,
+      "reusedOriginal": false
+    },
+    {
+      "index": 3,
+      "char": "ˋ",
+      "filename": "ˋ.svg",
+      "strokeCount": 1,
+      "source": "依教育部標準自主繪製筆畫構形",
+      "sourceUrl": "https://language.moe.gov.tw/001/Upload/files/SITE_CONTENT/M0001/deploy/html_ch/index.html",
+      "license": null,
+      "reusedOriginal": false
+    },
+    {
+      "index": 4,
+      "char": "˙",
+      "filename": "˙.svg",
+      "strokeCount": 1,
+      "source": "依教育部標準自主繪製筆畫構形",
+      "sourceUrl": "https://language.moe.gov.tw/001/Upload/files/SITE_CONTENT/M0001/deploy/html_ch/index.html",
+      "license": null,
+      "reusedOriginal": false
+    },
+    {
+      "index": 5,
+      "char": "ㄅ",
+      "filename": "ㄅ.svg",
+      "strokeCount": 1,
+      "source": "依教育部標準自主繪製筆畫構形",
+      "sourceUrl": "https://language.moe.gov.tw/001/Upload/files/SITE_CONTENT/M0001/deploy/html_ch/index.html",
+      "license": null,
+      "reusedOriginal": false
+    },
+    {
+      "index": 6,
+      "char": "ㄆ",
+      "filename": "ㄆ.svg",
+      "strokeCount": 2,
+      "source": "依教育部標準自主繪製筆畫構形",
+      "sourceUrl": "https://language.moe.gov.tw/001/Upload/files/SITE_CONTENT/M0001/deploy/html_ch/index.html",
+      "license": null,
+      "reusedOriginal": false
+    },
+    {
+      "index": 7,
+      "char": "ㄇ",
+      "filename": "ㄇ.svg",
+      "strokeCount": 2,
+      "source": "依教育部標準自主繪製筆畫構形",
+      "sourceUrl": "https://language.moe.gov.tw/001/Upload/files/SITE_CONTENT/M0001/deploy/html_ch/index.html",
+      "license": null,
+      "reusedOriginal": false
+    },
+    {
+      "index": 8,
+      "char": "ㄈ",
+      "filename": "ㄈ.svg",
+      "strokeCount": 2,
+      "source": "依教育部標準自主繪製筆畫構形",
+      "sourceUrl": "https://language.moe.gov.tw/001/Upload/files/SITE_CONTENT/M0001/deploy/html_ch/index.html",
+      "license": null,
+      "reusedOriginal": false
+    },
+    {
+      "index": 9,
+      "char": "ㄉ",
+      "filename": "ㄉ.svg",
+      "strokeCount": 2,
+      "source": "依教育部標準自主繪製筆畫構形",
+      "sourceUrl": "https://language.moe.gov.tw/001/Upload/files/SITE_CONTENT/M0001/deploy/html_ch/index.html",
+      "license": null,
+      "reusedOriginal": false
+    },
+    {
+      "index": 10,
+      "char": "ㄊ",
+      "filename": "ㄊ.svg",
+      "strokeCount": 3,
+      "source": "依教育部標準自主繪製筆畫構形",
+      "sourceUrl": "https://language.moe.gov.tw/001/Upload/files/SITE_CONTENT/M0001/deploy/html_ch/index.html",
+      "license": null,
+      "reusedOriginal": false
+    },
+    {
+      "index": 11,
+      "char": "ㄋ",
+      "filename": "ㄋ.svg",
+      "strokeCount": 1,
+      "source": "依教育部標準自主繪製筆畫構形",
+      "sourceUrl": "https://language.moe.gov.tw/001/Upload/files/SITE_CONTENT/M0001/deploy/html_ch/index.html",
+      "license": null,
+      "reusedOriginal": false
+    },
+    {
+      "index": 12,
+      "char": "ㄌ",
+      "filename": "ㄌ.svg",
+      "strokeCount": 2,
+      "source": "依教育部標準自主繪製筆畫構形",
+      "sourceUrl": "https://language.moe.gov.tw/001/Upload/files/SITE_CONTENT/M0001/deploy/html_ch/index.html",
+      "license": null,
+      "reusedOriginal": false
+    },
+    {
+      "index": 13,
+      "char": "ㄍ",
+      "filename": "ㄍ.svg",
+      "strokeCount": 2,
+      "source": "依教育部標準自主繪製筆畫構形",
+      "sourceUrl": "https://language.moe.gov.tw/001/Upload/files/SITE_CONTENT/M0001/deploy/html_ch/index.html",
+      "license": null,
+      "reusedOriginal": false
+    },
+    {
+      "index": 14,
+      "char": "ㄎ",
+      "filename": "ㄎ.svg",
+      "strokeCount": 2,
+      "source": "依教育部標準自主繪製筆畫構形",
+      "sourceUrl": "https://language.moe.gov.tw/001/Upload/files/SITE_CONTENT/M0001/deploy/html_ch/index.html",
+      "license": null,
+      "reusedOriginal": false
+    },
+    {
+      "index": 15,
+      "char": "ㄏ",
+      "filename": "ㄏ.svg",
+      "strokeCount": 2,
+      "source": "依教育部標準自主繪製筆畫構形",
+      "sourceUrl": "https://language.moe.gov.tw/001/Upload/files/SITE_CONTENT/M0001/deploy/html_ch/index.html",
+      "license": null,
+      "reusedOriginal": false
+    },
+    {
+      "index": 16,
+      "char": "ㄐ",
+      "filename": "ㄐ.svg",
+      "strokeCount": 2,
+      "source": "依教育部標準自主繪製筆畫構形",
+      "sourceUrl": "https://language.moe.gov.tw/001/Upload/files/SITE_CONTENT/M0001/deploy/html_ch/index.html",
+      "license": null,
+      "reusedOriginal": false
+    },
+    {
+      "index": 17,
+      "char": "ㄑ",
+      "filename": "ㄑ.svg",
+      "strokeCount": 1,
+      "source": "依教育部標準自主繪製筆畫構形",
+      "sourceUrl": "https://language.moe.gov.tw/001/Upload/files/SITE_CONTENT/M0001/deploy/html_ch/index.html",
+      "license": null,
+      "reusedOriginal": false
+    },
+    {
+      "index": 18,
+      "char": "ㄒ",
+      "filename": "ㄒ.svg",
+      "strokeCount": 2,
+      "source": "依教育部標準自主繪製筆畫構形",
+      "sourceUrl": "https://language.moe.gov.tw/001/Upload/files/SITE_CONTENT/M0001/deploy/html_ch/index.html",
+      "license": null,
+      "reusedOriginal": false
+    },
+    {
+      "index": 19,
+      "char": "ㄓ",
+      "filename": "ㄓ.svg",
+      "strokeCount": 4,
+      "source": "依教育部標準自主繪製筆畫構形",
+      "sourceUrl": "https://language.moe.gov.tw/001/Upload/files/SITE_CONTENT/M0001/deploy/html_ch/index.html",
+      "license": null,
+      "reusedOriginal": false
+    },
+    {
+      "index": 20,
+      "char": "ㄔ",
+      "filename": "ㄔ.svg",
+      "strokeCount": 3,
+      "source": "依教育部標準自主繪製筆畫構形",
+      "sourceUrl": "https://language.moe.gov.tw/001/Upload/files/SITE_CONTENT/M0001/deploy/html_ch/index.html",
+      "license": null,
+      "reusedOriginal": false
+    },
+    {
+      "index": 21,
+      "char": "ㄕ",
+      "filename": "ㄕ.svg",
+      "strokeCount": 3,
+      "source": "依教育部標準自主繪製筆畫構形",
+      "sourceUrl": "https://language.moe.gov.tw/001/Upload/files/SITE_CONTENT/M0001/deploy/html_ch/index.html",
+      "license": null,
+      "reusedOriginal": false
+    },
+    {
+      "index": 22,
+      "char": "ㄖ",
+      "filename": "ㄖ.svg",
+      "strokeCount": 4,
+      "source": "依教育部標準自主繪製筆畫構形",
+      "sourceUrl": "https://language.moe.gov.tw/001/Upload/files/SITE_CONTENT/M0001/deploy/html_ch/index.html",
+      "license": null,
+      "reusedOriginal": false
+    },
+    {
+      "index": 23,
+      "char": "ㄗ",
+      "filename": "ㄗ.svg",
+      "strokeCount": 2,
+      "source": "依教育部標準自主繪製筆畫構形",
+      "sourceUrl": "https://language.moe.gov.tw/001/Upload/files/SITE_CONTENT/M0001/deploy/html_ch/index.html",
+      "license": null,
+      "reusedOriginal": false
+    },
+    {
+      "index": 24,
+      "char": "ㄘ",
+      "filename": "ㄘ.svg",
+      "strokeCount": 2,
+      "source": "依教育部標準自主繪製筆畫構形",
+      "sourceUrl": "https://language.moe.gov.tw/001/Upload/files/SITE_CONTENT/M0001/deploy/html_ch/index.html",
+      "license": null,
+      "reusedOriginal": false
+    },
+    {
+      "index": 25,
+      "char": "ㄙ",
+      "filename": "ㄙ.svg",
+      "strokeCount": 2,
+      "source": "依教育部標準自主繪製筆畫構形",
+      "sourceUrl": "https://language.moe.gov.tw/001/Upload/files/SITE_CONTENT/M0001/deploy/html_ch/index.html",
+      "license": null,
+      "reusedOriginal": false
+    },
+    {
+      "index": 26,
+      "char": "ㄚ",
+      "filename": "ㄚ.svg",
+      "strokeCount": 3,
+      "source": "依教育部標準自主繪製筆畫構形",
+      "sourceUrl": "https://language.moe.gov.tw/001/Upload/files/SITE_CONTENT/M0001/deploy/html_ch/index.html",
+      "license": null,
+      "reusedOriginal": false
+    },
+    {
+      "index": 27,
+      "char": "ㄛ",
+      "filename": "ㄛ.svg",
+      "strokeCount": 2,
+      "source": "依教育部標準自主繪製筆畫構形",
+      "sourceUrl": "https://language.moe.gov.tw/001/Upload/files/SITE_CONTENT/M0001/deploy/html_ch/index.html",
+      "license": null,
+      "reusedOriginal": false
+    },
+    {
+      "index": 28,
+      "char": "ㄜ",
+      "filename": "ㄜ.svg",
+      "strokeCount": 2,
+      "source": "依教育部標準自主繪製筆畫構形",
+      "sourceUrl": "https://language.moe.gov.tw/001/Upload/files/SITE_CONTENT/M0001/deploy/html_ch/index.html",
+      "license": null,
+      "reusedOriginal": false
+    },
+    {
+      "index": 29,
+      "char": "ㄝ",
+      "filename": "ㄝ.svg",
+      "strokeCount": 3,
+      "source": "依教育部標準自主繪製筆畫構形",
+      "sourceUrl": "https://language.moe.gov.tw/001/Upload/files/SITE_CONTENT/M0001/deploy/html_ch/index.html",
+      "license": null,
+      "reusedOriginal": false
+    },
+    {
+      "index": 30,
+      "char": "ㄞ",
+      "filename": "ㄞ.svg",
+      "strokeCount": 3,
+      "source": "依教育部標準自主繪製筆畫構形",
+      "sourceUrl": "https://language.moe.gov.tw/001/Upload/files/SITE_CONTENT/M0001/deploy/html_ch/index.html",
+      "license": null,
+      "reusedOriginal": false
+    },
+    {
+      "index": 31,
+      "char": "ㄟ",
+      "filename": "ㄟ.svg",
+      "strokeCount": 1,
+      "source": "依教育部標準自主繪製筆畫構形",
+      "sourceUrl": "https://language.moe.gov.tw/001/Upload/files/SITE_CONTENT/M0001/deploy/html_ch/index.html",
+      "license": null,
+      "reusedOriginal": false
+    },
+    {
+      "index": 32,
+      "char": "ㄠ",
+      "filename": "ㄠ.svg",
+      "strokeCount": 3,
+      "source": "依教育部標準自主繪製筆畫構形",
+      "sourceUrl": "https://language.moe.gov.tw/001/Upload/files/SITE_CONTENT/M0001/deploy/html_ch/index.html",
+      "license": null,
+      "reusedOriginal": false
+    },
+    {
+      "index": 33,
+      "char": "ㄡ",
+      "filename": "ㄡ.svg",
+      "strokeCount": 2,
+      "source": "依教育部標準自主繪製筆畫構形",
+      "sourceUrl": "https://language.moe.gov.tw/001/Upload/files/SITE_CONTENT/M0001/deploy/html_ch/index.html",
+      "license": null,
+      "reusedOriginal": false
+    },
+    {
+      "index": 34,
+      "char": "ㄢ",
+      "filename": "ㄢ.svg",
+      "strokeCount": 2,
+      "source": "依教育部標準自主繪製筆畫構形",
+      "sourceUrl": "https://language.moe.gov.tw/001/Upload/files/SITE_CONTENT/M0001/deploy/html_ch/index.html",
+      "license": null,
+      "reusedOriginal": false
+    },
+    {
+      "index": 35,
+      "char": "ㄣ",
+      "filename": "ㄣ.svg",
+      "strokeCount": 1,
+      "source": "依教育部標準自主繪製筆畫構形",
+      "sourceUrl": "https://language.moe.gov.tw/001/Upload/files/SITE_CONTENT/M0001/deploy/html_ch/index.html",
+      "license": null,
+      "reusedOriginal": false
+    },
+    {
+      "index": 36,
+      "char": "ㄤ",
+      "filename": "ㄤ.svg",
+      "strokeCount": 3,
+      "source": "依教育部標準自主繪製筆畫構形",
+      "sourceUrl": "https://language.moe.gov.tw/001/Upload/files/SITE_CONTENT/M0001/deploy/html_ch/index.html",
+      "license": null,
+      "reusedOriginal": false
+    },
+    {
+      "index": 37,
+      "char": "ㄥ",
+      "filename": "ㄥ.svg",
+      "strokeCount": 1,
+      "source": "依教育部標準自主繪製筆畫構形",
+      "sourceUrl": "https://language.moe.gov.tw/001/Upload/files/SITE_CONTENT/M0001/deploy/html_ch/index.html",
+      "license": null,
+      "reusedOriginal": false
+    },
+    {
+      "index": 38,
+      "char": "ㄦ",
+      "filename": "ㄦ.svg",
+      "strokeCount": 2,
+      "source": "依教育部標準自主繪製筆畫構形",
+      "sourceUrl": "https://language.moe.gov.tw/001/Upload/files/SITE_CONTENT/M0001/deploy/html_ch/index.html",
+      "license": null,
+      "reusedOriginal": false
+    },
+    {
+      "index": 39,
+      "char": "ㄧ",
+      "filename": "ㄧ.svg",
+      "strokeCount": 1,
+      "source": "依教育部標準自主繪製筆畫構形",
+      "sourceUrl": "https://language.moe.gov.tw/001/Upload/files/SITE_CONTENT/M0001/deploy/html_ch/index.html",
+      "license": null,
+      "reusedOriginal": false
+    },
+    {
+      "index": 40,
+      "char": "ㄨ",
+      "filename": "ㄨ.svg",
+      "strokeCount": 2,
+      "source": "依教育部標準自主繪製筆畫構形",
+      "sourceUrl": "https://language.moe.gov.tw/001/Upload/files/SITE_CONTENT/M0001/deploy/html_ch/index.html",
+      "license": null,
+      "reusedOriginal": false
+    },
+    {
+      "index": 41,
+      "char": "ㄩ",
+      "filename": "ㄩ.svg",
+      "strokeCount": 2,
+      "source": "依教育部標準自主繪製筆畫構形",
+      "sourceUrl": "https://language.moe.gov.tw/001/Upload/files/SITE_CONTENT/M0001/deploy/html_ch/index.html",
+      "license": null,
+      "reusedOriginal": false
+    }
+  ]
+}
