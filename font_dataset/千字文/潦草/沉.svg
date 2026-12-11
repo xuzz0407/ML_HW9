@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-300 -300 900 900" width="900" height="900" overflow="visible">
+<path d="M 89.355 98.437 L 95.983 102.415 L 103.302 106.929 L 107.805 109.732 L 109.909 112.414 L 117.142 120.985 L 118.398 121.987 L 119.942 122.432 L 121.538 122.252 L 122.945 121.476 L 123.947 120.22 L 124.392 118.676 L 124.212 117.08 L 123.436 115.673 L 116.223 107.127 L 113.083 103.411 L 107.656 99.939 L 100.265 95.382 L 93.593 91.377 L 92.081 90.835 L 90.476 90.912 L 89.024 91.598 L 87.944 92.788 L 87.402 94.3 L 87.48 95.905 L 88.166 97.358 Z" fill="black" fill-rule="nonzero"/>
+<path d="M 72.585 152.632 L 79.602 155.087 L 83.953 157.612 L 86.39 160.659 L 87.639 161.668 L 89.18 162.123 L 90.778 161.954 L 92.189 161.186 L 93.199 159.936 L 93.653 158.395 L 93.484 156.798 L 92.716 155.387 L 89.136 151.212 L 82.98 147.577 L 75.319 144.865 L 73.729 144.637 L 72.173 145.035 L 70.887 145.999 L 70.068 147.381 L 69.841 148.972 L 70.239 150.528 L 71.203 151.813 Z" fill="black" fill-rule="nonzero"/>
+<path d="M 76.31156 225.75401 L 81.60365 230.78632 L 86.93804 235.85512 L 94.23298 236.71237 L 96.63376 230.60742 L 98.76979 224.13795 L 100.76939 217.53456 L 102.60156 210.79815 L 104.2545 203.93243 L 105.73313 196.95215 L 107.05592 189.8812 L 108.2599 182.7514 L 109.38931 175.59811 L 110.5 168.44997 L 110.4329 166.84508 L 109.75567 165.3877 L 108.57311 164.30087 L 107.0636 163.74899 L 105.45877 163.81709 L 104.00139 164.49432 L 102.91456 165.67688 L 102.36262 167.18539 L 101.25332 174.32342 L 100.13271 181.42408 L 98.94878 188.43944 L 97.65678 195.34219 L 96.22266 202.11638 L 94.62485 208.7533 L 92.8548 215.2605 L 90.91749 221.65369 L 88.83312 227.96872 L 87.88299 231.46825 L 92.61119 229.88565 L 87.27792 224.81879 L 81.98683 219.78641 L 80.62888 218.92771 L 79.0462 218.65382 L 77.47885 219.00716 L 76.16593 219.93304 L 75.30717 221.29 L 75.03334 222.87367 L 75.38568 224.44108 Z" fill="black" fill-rule="nonzero"/>
+<path d="M 126.448 104.04 L 129.138 113.108 L 129.309 111.615 L 127.05 118.787 L 120.786 132.454 L 118.172 140.881 L 117.457 147.125 L 117.596 148.725 L 118.337 150.151 L 119.567 151.184 L 121.099 151.669 L 122.699 151.53 L 124.125 150.789 L 125.159 149.559 L 125.643 148.027 L 126.206 142.687 L 128.421 135.542 L 134.676 121.892 L 137.269 113.723 L 137.036 110.776 L 134.343 101.698 L 133.595 100.277 L 132.359 99.25 L 130.824 98.774 L 129.225 98.922 L 127.803 99.67 L 126.776 100.906 L 126.301 102.44 Z" fill="black" fill-rule="nonzero"/>
+<path d="M 138.219 119.291 L 144.375 115.432 L 147.545 110.464 L 152.488 109.317 L 158.764 107.585 L 165.114 105.882 L 171.544 104.207 L 178.06 102.557 L 184.666 100.933 L 191.133 99.388 L 188.135 98.905 L 193.724 102.556 L 199.421 106.251 L 199.606 103.234 L 197.493 104.984 L 192.99 110.421 L 188.537 115.88 L 184.134 121.35 L 183.39 122.774 L 183.248 124.374 L 183.728 125.907 L 184.759 127.14 L 186.183 127.884 L 187.784 128.026 L 189.316 127.545 L 190.549 126.514 L 194.936 121.065 L 199.352 115.65 L 203.821 110.254 L 207.669 104.91 L 203.898 99.339 L 198.216 95.655 L 192.639 92.011 L 189.362 91.345 L 182.726 92.93 L 176.067 94.567 L 169.496 96.231 L 163.009 97.921 L 156.602 99.639 L 150.268 101.387 L 142.728 103.785 L 138.688 109.476 L 133.936 112.257 L 132.754 113.344 L 132.077 114.801 L 132.009 116.407 L 132.561 117.915 L 133.648 119.098 L 135.105 119.775 L 136.71 119.843 Z" fill="black" fill-rule="nonzero"/>
+<path d="M 128.877 150.048 L 135.379 154.802 L 138.625 157.029 L 139.514 152.157 L 133.941 154.533 L 132.934 162.533 L 132.84 169.054 L 132.812 175.723 L 132.851 182.626 L 132.934 187.458 L 132.52 188.334 L 130.331 195.28 L 128.19 202.84079 L 126.108 215.00811 L 125.349 221.48925 L 123.548 228.36229 L 119.656 247.01785 L 115.796 270.26831 L 111.977 298.04375 L 111.456 305.08792 L 111.556 312.7789 L 112.262 319.91966 L 113.466 325.31433 L 114.986 328 L 116.589 327.48239 L 118.033 323.85679 L 119.096 317.78475 L 122.897 287.39708 L 126.715 261.67163 L 130.564 240.49704 L 132.884 229.72886 L 134.044 219.67226 L 136.103 205.98317 L 138.206 197.687 L 140.368 190.829 L 141.146 188.073 L 141.086 182.55 L 141.047 175.716 L 141.074 169.129 L 141.164 162.826 L 140.849 159.016 L 143.603 159.305 L 144.801 151.581 L 140.229 148.147 L 133.738 143.4 L 132.281 142.723 L 130.676 142.655 L 129.167 143.207 L 127.984 144.294 L 127.307 145.751 L 127.239 147.356 L 127.79 148.865 Z" fill="black" fill-rule="nonzero"/>
+<path d="M 150.43586 150.72304 L 154.96684 147.0972 L 159.84023 145.13457 L 165.60758 143.54022 L 171.63445 141.9044 L 168.87653 141.67775 L 174.43004 144.20186 L 178.03691 145.69368 L 176.32581 142.42164 L 173.85237 149.18646 L 171.42089 155.97251 L 169.03502 162.76695 L 166.77383 169.34162 L 166.55376 170.69396 L 166.1879 177.78953 L 165.88165 184.91327 L 165.63601 192.04619 L 165.45443 199.17946 L 165.41756 203.76181 L 166.61106 207.50941 L 168.92393 214.16458 L 171.2804 220.75193 L 172.49905 222.49109 L 177.64847 227.05084 L 182.87537 231.64169 L 186.70673 234.8496 L 190.75265 235.7596 L 197.46509 236.92049 L 204.2302 238.10818 L 211.05382 239.32597 L 213.69123 239.36806 L 219.59055 237.29997 L 226.01201 235.07099 L 232.17501 232.95864 L 234.26073 231.22242 L 237.64538 226.59822 L 237.82406 222.50095 L 237.17411 215.64254 L 236.57647 208.81791 L 236.0296 202.01797 L 235.52809 195.23142 L 235.09955 193.68287 L 234.11148 192.41642 L 232.71402 191.6242 L 231.11913 191.42746 L 229.57058 191.856 L 228.30408 192.84508 L 227.51286 194.24258 L 227.31612 195.83747 L 227.81921 202.65114 L 228.37014 209.50737 L 228.97274 216.39034 L 229.62669 223.28701 L 230.1936 223.09342 L 227.69056 226.25776 L 229.20487 225.27867 L 223.32882 227.28489 L 216.87473 229.52518 L 211.41225 231.45494 L 212.50111 231.2186 L 205.66556 229.99919 L 198.87964 228.8074 L 192.15132 227.64368 L 190.61155 227.59903 L 188.303 225.44726 L 183.09518 220.87444 L 177.95822 216.32536 L 179.01417 217.92081 L 176.69088 211.42631 L 174.39543 204.82113 L 173.57849 202.65841 L 173.68777 199.36962 L 173.86741 192.29232 L 174.11028 185.23136 L 174.41376 178.17958 L 174.77773 171.11995 L 174.58855 171.94017 L 176.81318 165.47073 L 179.18145 158.72544 L 181.59628 151.98959 L 184.05816 145.2542 L 183.31309 139.37014 L 177.84585 136.70936 L 172.26989 134.17407 L 169.47745 133.95662 L 163.42719 135.59923 L 157.17539 137.34242 L 150.79056 139.99991 L 145.33317 144.25913 L 144.29072 145.48225 L 143.79507 147.0104 L 143.92246 148.61126 L 144.65256 150.04243 L 145.87468 151.08482 L 147.40283 151.58048 L 149.00469 151.45314 Z" fill="black" fill-rule="nonzero"/>
+<!-- MODIFIED 2026-12-11 for ML_HW9: resized or extended one stroke to fit the writing prompt.
+Source: https://github.com/parsimonhi/animCJK/blob/5bcfadee2ecdea8f87bea22fef6985017b116191/graphicsZhHans.txt (Arphic Public License)
+ARPHIC PUBLIC LICENSE
+
+Copyright (C) 1999 Arphic Technology Co., Ltd.
+11Fl. No.168, Yung Chi Rd., Taipei, 110 Taiwan
+All rights reserved except as specified below.
+
+Everyone is permitted to copy and distribute verbatim copies of this license document, but changing it is forbidden.
+
+Preamble
+
+   The licenses for most software are designed to take away your freedom to share and change it. By contrast, the ARPHIC PUBLIC LICENSE specifically permits and encourages you to use this software, provided that you give the recipients all the rights that we gave you and make sure they can get the modifications of this software.
+
+Legal Terms
+
+0. Definitions:
+   Throughout this License, "Font" means the TrueType fonts "AR PL Mingti2L Big5", "AR PL KaitiM Big5" (BIG-5 character set) and "AR PL SungtiL GB", "AR PL KaitiM GB" (GB character set) which are originally distributed by Arphic, and the derivatives of those fonts created through any modification including modifying glyph, reordering glyph, converting format, changing font name, or adding/deleting some characters in/from glyph table.
+
+   "PL" means "Public License".
+
+   "Copyright Holder" means whoever is named in the copyright or copyrights for the Font.
+
+   "You" means the licensee, or person copying, redistributing or modifying the Font.
+
+   "Freely Available" means that you have the freedom to copy or modify the Font as well as redistribute copies of the Font under the same conditions you received, not price. If you wish, you can charge for this service.
+
+1. Copying & Distribution
+   You may copy and distribute verbatim copies of this Font in any medium, without restriction, provided that you retain this license file (ARPHICPL.TXT) unaltered in all copies.
+
+2. Modification
+   You may otherwise modify your copy of this Font in any way, including modifying glyph, reordering glyph, converting format, changing font name, or adding/deleting some characters in/from glyph table, and copy and distribute such modifications under the terms of Section 1 above, provided that the following conditions are met:
+
+   a) You must insert a prominent notice in each modified file stating how and when you changed that file.
+
+   b) You must make such modifications Freely Available as a whole to all third parties under the terms of this License, such as by offering access to copy the modifications from a designated place, or distributing the modifications on a medium customarily used for software interchange.
+
+   c) If the modified fonts normally reads commands interactively when run, you must cause it, when started running for such interactive use in the most ordinary way, to print or display an announcement including an appropriate copyright notice and a notice that there is no warranty (or else, saying that you provide a warranty) and that users may redistribute the Font under these conditions, and telling the user how to view a copy of this License.
+
+   These requirements apply to the modified work as a whole. If identifiable sections of that work are not derived from the Font, and can be reasonably considered independent and separate works in themselves, then this License and its terms, do not apply to those sections when you distribute them as separate works. Therefore, mere aggregation of another work not based on the Font with the Font on a volume of a storage or distribution medium does not bring the other work under the scope of this License.
+
+3. Condition Subsequent
+   You may not copy, modify, sublicense, or distribute the Font except as expressly provided under this License. Any attempt otherwise to copy, modify, sublicense or distribute the Font will automatically retroactively void your rights under this License. However, parties who have received copies or rights from you under this License will keep their licenses valid so long as such parties remain in full compliance.
+
+4. Acceptance
+   You are not required to accept this License, since you have not signed it. However, nothing else grants you permission to copy, modify, sublicense or distribute the Font. These actions are prohibited by law if you do not accept this License. Therefore, by copying, modifying, sublicensing or distributing the Font, you indicate your acceptance of this License and all its terms and conditions.
+
+5. Automatic Receipt
+   Each time you redistribute the Font, the recipient automatically receives a license from the original licensor to copy, distribute or modify the Font subject to these terms and conditions. You may not impose any further restrictions on the recipients' exercise of the rights granted herein. You are not responsible for enforcing compliance by third parties to this License. 
+
+6. Contradiction
+   If, as a consequence of a court judgment or allegation of patent infringement or for any other reason (not limited to patent issues), conditions are imposed on you (whether by court order, agreement or otherwise) that contradict the conditions of this License, they do not excuse you from the conditions of this License. If you cannot distribute so as to satisfy simultaneously your obligations under this License and any other pertinent obligations, then as a consequence you may not distribute the Font at all. For example, if a patent license would not permit royalty-free redistribution of the Font by all those who receive copies directly or indirectly through you, then the only way you could satisfy both it and this License would be to refrain entirely from distribution of the Font.
+
+   If any portion of this section is held invalid or unenforceable under any particular circumstance, the balance of the section is intended to apply and the section as a whole is intended to apply in other circumstances. 
+
+7. NO WARRANTY
+   BECAUSE THE FONT IS LICENSED FREE OF CHARGE, THERE IS NO WARRANTY FOR THE FONT, TO THE EXTENT PERMITTED BY APPLICABLE LAW. EXCEPT WHEN OTHERWISE STATED IN WRITING THE COPYRIGHT HOLDERS OR OTHER PARTIES PROVIDE THE FONT "AS IS" WITHOUT WARRANTY OF ANY KIND, EITHER EXPRESSED OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE. THE ENTIRE RISK AS TO THE QUALITY AND PERFORMANCE OF THE FONT IS WITH YOU. SHOULD THE FONT PROVE DEFECTIVE, YOU ASSUME THE COST OF ALL NECESSARY SERVICING, REPAIR OR CORRECTION.
+
+8. DAMAGES WAIVER
+   UNLESS REQUIRED BY APPLICABLE LAW OR AGREED TO IN WRITING, IN NO EVENT WILL ANY COPYRIGHTT HOLDERS, OR OTHER PARTIES WHO MAY COPY, MODIFY OR REDISTRIBUTE THE FONT AS PERMITTED ABOVE, BE LIABLE TO YOU FOR ANY DIRECT, INDIRECT, CONSEQUENTIAL, INCIDENTAL, SPECIAL OR EXEMPLARY DAMAGES ARISING OUT OF THE USE OR INABILITY TO USE THE FONT (INCLUDING BUT NOT LIMITED TO PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA OR PROFITS; OR BUSINESS INTERRUPTION), EVEN IF SUCH HOLDERS OR OTHER PARTIES HAVE BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.
+-->
+<!-- MODIFIED 2026-11-30 for ML_HW9: generated handwritten geometry. Original: AnimCJK zh-Hans (https://github.com/parsimonhi/animCJK/blob/5bcfadee2ecdea8f87bea22fef6985017b116191/graphicsZhHans.txt), derived from Arphic fonts. Arphic Public License; see embedded license below. -->
+</svg>
