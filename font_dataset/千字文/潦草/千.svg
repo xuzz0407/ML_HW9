@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-300 -300 900 900" width="900" height="900" overflow="visible">
+<path d="M 166.35741 80.82149 L 169.25364 86.85433 L 170.96123 89.67757 L 171.37032 86.72493 L 165.23943 90.02058 L 159.27527 93.09666 L 153.90795 95.40792 L 146.13491 95.56833 L 138.99521 98.89122 L 132.41749 102.24857 L 128.50683 105.69363 L 123.3005 107.28333 L 117.33431 109.06052 L 111.35382 110.82394 L 109.9308 111.57049 L 108.90182 112.80433 L 108.42387 114.33841 L 108.56835 115.93817 L 109.3149 117.36119 L 110.54873 118.39017 L 112.08282 118.86812 L 113.68258 118.72364 L 119.67426 116.9568 L 125.73205 115.15137 L 132.44163 112.92747 L 136.90635 109.15196 L 142.64276 106.27524 L 147.94903 103.60029 L 155.50029 103.48733 L 162.74414 100.56544 L 169.07528 97.30832 L 175.28142 93.97156 L 179.17715 89.11078 L 176.66921 83.27353 L 173.78113 77.25713 L 172.81607 75.97186 L 171.43396 75.15441 L 169.84264 74.92781 L 168.28662 75.32692 L 167.00235 76.29203 L 166.18389 77.67409 L 165.9573 79.26542 Z" fill="black" fill-rule="nonzero"/>
+<path d="M 78.756 174.499 L 83.679 173.681 L 88.628 172.918 L 92.736 172.315 L 94.82 171.433 L 99.919 169.048 L 105.07 166.723 L 110.3 164.451 L 115.62 162.234 L 121.038 160.071 L 126.168 158.089 L 134.831 156.469 L 145.53 155.298 L 151.747 153.59 L 158.713 151.526 L 160.861 147.804 L 162.816 146.293 L 168.634 144.78 L 175.137 143.121 L 181.754 141.516 L 188.478 139.965 L 195.317 138.463 L 194.585 138.503 L 201.211 138.729 L 208.195 139.017 L 215.251 139.36 L 222.379 139.756 L 223.969 139.531 L 225.352 138.714 L 226.318 137.43 L 226.718 135.874 L 226.493 134.283 L 225.676 132.9 L 224.391 131.935 L 222.836 131.534 L 215.679 131.136 L 208.566 130.791 L 201.522 130.499 L 194.79 130.271 L 193.552 130.42 L 186.669 131.931 L 179.859 133.502 L 173.149 135.129 L 166.548 136.814 L 159.494 138.758 L 154.56 142.502 L 154.306 144.569 L 149.575 145.647 L 144.158 147.178 L 133.646 148.319 L 124.085 150.122 L 118.045 152.4 L 112.51 154.609 L 107.076 156.874 L 101.736 159.193 L 96.481 161.565 L 91.318 163.98 L 90.924 164.282 L 87.409 164.774 L 82.377 165.55 L 77.407 166.375 L 75.904 166.943 L 74.732 168.042 L 74.07 169.506 L 74.019 171.112 L 74.587 172.615 L 75.686 173.786 L 77.15 174.448 Z" fill="black" fill-rule="nonzero"/>
+<path d="M 141.195 110.254 L 146.482 112.088 L 147.167 112.012 L 151.513 116.164 L 151.735 116.22 L 151.404 118.83 L 150.942 124.957 L 150.583 130.62 L 148.657 136.689 L 146.643 144.005 L 146.477 151.074 L 146.477 158.539 L 149.088 163.84 L 148.834 169.432 L 148.709 176.049 L 148.629 182.737 L 148.595 189.55969 L 148.605 197.83945 L 148.659 208.13353 L 148.756 220.48736 L 148.894 234.94556 L 149.071 251.54225 L 149.287 270.30494 L 149.538 291.24826 L 149.822 314.35409 L 150.198 319.67248 L 151.142 324.17499 L 152.513 327.1176 L 154.099 328 L 155.662 326.67736 L 156.961 323.36987 L 157.8 318.63984 L 158.051 313.25672 L 157.767 290.30172 L 157.517 269.55394 L 157.303 250.97422 L 157.127 234.53798 L 156.989 220.2228 L 156.893 207.98653 L 156.84 197.78672 L 156.83 189.5758 L 156.864 182.807 L 156.943 176.176 L 157.067 169.617 L 157.153 162.175 L 154.532 156.824 L 154.711 151.206 L 154.785 145.238 L 156.553 139.026 L 158.667 132.187 L 159.155 125.55 L 159.615 119.465 L 159.863 114.896 L 157.637 110.659 L 152.192 105.488 L 149.093 104.278 L 143.893 102.474 L 142.302 102.254 L 140.747 102.659 L 139.466 103.629 L 138.654 105.015 L 138.434 106.606 L 138.839 108.161 L 139.809 109.442 Z" fill="black" fill-rule="nonzero"/>
+<!-- MODIFIED 2026-12-11 for ML_HW9: resized or extended one stroke to fit the writing prompt.
+Source: https://github.com/parsimonhi/animCJK/blob/5bcfadee2ecdea8f87bea22fef6985017b116191/graphicsZhHant.txt (Arphic Public License)
+ARPHIC PUBLIC LICENSE
+
+Copyright (C) 1999 Arphic Technology Co., Ltd.
+11Fl. No.168, Yung Chi Rd., Taipei, 110 Taiwan
+All rights reserved except as specified below.
+
+Everyone is permitted to copy and distribute verbatim copies of this license document, but changing it is forbidden.
+
+Preamble
+
+   The licenses for most software are designed to take away your freedom to share and change it. By contrast, the ARPHIC PUBLIC LICENSE specifically permits and encourages you to use this software, provided that you give the recipients all the rights that we gave you and make sure they can get the modifications of this software.
+
+Legal Terms
+
+0. Definitions:
+   Throughout this License, "Font" means the TrueType fonts "AR PL Mingti2L Big5", "AR PL KaitiM Big5" (BIG-5 character set) and "AR PL SungtiL GB", "AR PL KaitiM GB" (GB character set) which are originally distributed by Arphic, and the derivatives of those fonts created through any modification including modifying glyph, reordering glyph, converting format, changing font name, or adding/deleting some characters in/from glyph table.
+
+   "PL" means "Public License".
+
+   "Copyright Holder" means whoever is named in the copyright or copyrights for the Font.
+
+   "You" means the licensee, or person copying, redistributing or modifying the Font.
+
+   "Freely Available" means that you have the freedom to copy or modify the Font as well as redistribute copies of the Font under the same conditions you received, not price. If you wish, you can charge for this service.
+
+1. Copying & Distribution
+   You may copy and distribute verbatim copies of this Font in any medium, without restriction, provided that you retain this license file (ARPHICPL.TXT) unaltered in all copies.
+
+2. Modification
+   You may otherwise modify your copy of this Font in any way, including modifying glyph, reordering glyph, converting format, changing font name, or adding/deleting some characters in/from glyph table, and copy and distribute such modifications under the terms of Section 1 above, provided that the following conditions are met:
+
+   a) You must insert a prominent notice in each modified file stating how and when you changed that file.
+
+   b) You must make such modifications Freely Available as a whole to all third parties under the terms of this License, such as by offering access to copy the modifications from a designated place, or distributing the modifications on a medium customarily used for software interchange.
+
+   c) If the modified fonts normally reads commands interactively when run, you must cause it, when started running for such interactive use in the most ordinary way, to print or display an announcement including an appropriate copyright notice and a notice that there is no warranty (or else, saying that you provide a warranty) and that users may redistribute the Font under these conditions, and telling the user how to view a copy of this License.
+
+   These requirements apply to the modified work as a whole. If identifiable sections of that work are not derived from the Font, and can be reasonably considered independent and separate works in themselves, then this License and its terms, do not apply to those sections when you distribute them as separate works. Therefore, mere aggregation of another work not based on the Font with the Font on a volume of a storage or distribution medium does not bring the other work under the scope of this License.
+
+3. Condition Subsequent
+   You may not copy, modify, sublicense, or distribute the Font except as expressly provided under this License. Any attempt otherwise to copy, modify, sublicense or distribute the Font will automatically retroactively void your rights under this License. However, parties who have received copies or rights from you under this License will keep their licenses valid so long as such parties remain in full compliance.
+
+4. Acceptance
+   You are not required to accept this License, since you have not signed it. However, nothing else grants you permission to copy, modify, sublicense or distribute the Font. These actions are prohibited by law if you do not accept this License. Therefore, by copying, modifying, sublicensing or distributing the Font, you indicate your acceptance of this License and all its terms and conditions.
+
+5. Automatic Receipt
+   Each time you redistribute the Font, the recipient automatically receives a license from the original licensor to copy, distribute or modify the Font subject to these terms and conditions. You may not impose any further restrictions on the recipients' exercise of the rights granted herein. You are not responsible for enforcing compliance by third parties to this License. 
+
+6. Contradiction
+   If, as a consequence of a court judgment or allegation of patent infringement or for any other reason (not limited to patent issues), conditions are imposed on you (whether by court order, agreement or otherwise) that contradict the conditions of this License, they do not excuse you from the conditions of this License. If you cannot distribute so as to satisfy simultaneously your obligations under this License and any other pertinent obligations, then as a consequence you may not distribute the Font at all. For example, if a patent license would not permit royalty-free redistribution of the Font by all those who receive copies directly or indirectly through you, then the only way you could satisfy both it and this License would be to refrain entirely from distribution of the Font.
+
+   If any portion of this section is held invalid or unenforceable under any particular circumstance, the balance of the section is intended to apply and the section as a whole is intended to apply in other circumstances. 
+
+7. NO WARRANTY
+   BECAUSE THE FONT IS LICENSED FREE OF CHARGE, THERE IS NO WARRANTY FOR THE FONT, TO THE EXTENT PERMITTED BY APPLICABLE LAW. EXCEPT WHEN OTHERWISE STATED IN WRITING THE COPYRIGHT HOLDERS OR OTHER PARTIES PROVIDE THE FONT "AS IS" WITHOUT WARRANTY OF ANY KIND, EITHER EXPRESSED OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE. THE ENTIRE RISK AS TO THE QUALITY AND PERFORMANCE OF THE FONT IS WITH YOU. SHOULD THE FONT PROVE DEFECTIVE, YOU ASSUME THE COST OF ALL NECESSARY SERVICING, REPAIR OR CORRECTION.
+
+8. DAMAGES WAIVER
+   UNLESS REQUIRED BY APPLICABLE LAW OR AGREED TO IN WRITING, IN NO EVENT WILL ANY COPYRIGHTT HOLDERS, OR OTHER PARTIES WHO MAY COPY, MODIFY OR REDISTRIBUTE THE FONT AS PERMITTED ABOVE, BE LIABLE TO YOU FOR ANY DIRECT, INDIRECT, CONSEQUENTIAL, INCIDENTAL, SPECIAL OR EXEMPLARY DAMAGES ARISING OUT OF THE USE OR INABILITY TO USE THE FONT (INCLUDING BUT NOT LIMITED TO PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA OR PROFITS; OR BUSINESS INTERRUPTION), EVEN IF SUCH HOLDERS OR OTHER PARTIES HAVE BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.
+-->
+<!-- MODIFIED 2026-11-30 for ML_HW9: generated handwritten geometry. Original: AnimCJK zh-Hant (https://github.com/parsimonhi/animCJK/blob/5bcfadee2ecdea8f87bea22fef6985017b116191/graphicsZhHant.txt), derived from Arphic fonts. Arphic Public License; see embedded license below. -->
+</svg>
